@@ -10,4 +10,4 @@ Views handle the display and management of "elements." Typically a single view i
 ### Elements
 Elements are the individual UI pieces on the screen; whether it's text, a button, or a dropdown. You can easily create custom elements by inheriting from VisualElement and then overriding it's methods. The most common usage for this is in dynamic lists.
 
-There are a plethora of prefab components included in the UI Framework package. Additionally, if you prefer to generate the base uGUI objects through the Editor you can attach components using the included editor menu. This *will* work for multiple objects at once
+There are a plethora of prefab components included in the UI Framework package. Additionally, if you prefer to generate the base uGUI objects through the Editor you can attach components using the included editor menu. This **will** work for multiple objects at once
