@@ -1,1 +1,11 @@
-Here's the UI Overview.
+# Basic Functionality
+This UI framework consists of three types of scripts which are added to uGUI objects. There are "controllers," "views," and then "elements."
+
+## Controllers
+Controllers handle navigation / presentation of different views. They are typically placed on the main Canvas in the scene. There is also a special controller for Alerts, than _can_ be placed on a separate canvas, but does not need to be.
+
+## Views
+Views handle the display and management of "elements." Typically a single view is active at once, but there are no limitations. There is a special kind of view called an "alert," which is simply a view that takes the entire focus of the screen. The vast majority of UI code should be in classes that inherit from views (or alerts).
+
+## Elements
+Elements are the individual UI pieces on the screen; whether it's text, a button, or a dropdown. You can easily create custom elements by inheriting from VisualElement and then overriding it's methods. The most common usage for this is in dynamic lists.
